@@ -1,0 +1,132 @@
+/* Base & dark theme */
+body {
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d0d0d;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+canvas#rainCanvas {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  z-index:-1;
+}
+
+/* Header */
+header {
+  text-align:center;
+  padding:60px 20px;
+  background: rgba(0,0,0,0.7);
+  text-shadow: 1px 1px 4px #000;
+}
+header h1 {
+  font-size:3em;
+  margin:0;
+}
+header p {
+  margin-top:10px;
+  font-size:1.2em;
+  color: #c0c0c0;
+}
+
+/* Main Sections */
+main {
+  max-width:1000px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* Story Generator */
+.story-generator h2 {
+  font-size:2em;
+  margin-bottom:15px;
+  color:#ffdf70;
+}
+
+.input-container {
+  display:flex;
+  flex-wrap: wrap;
+  gap:10px;
+  margin-bottom:20px;
+}
+input[type=text] {
+  flex:1;
+  padding:12px;
+  font-size:1em;
+  border-radius:6px;
+  border:none;
+  outline:none;
+}
+button {
+  padding:12px 20px;
+  font-size:1em;
+  border:none;
+  border-radius:6px;
+  background:#ffdf70;
+  color:#000;
+  cursor:pointer;
+  transition: transform 0.2s ease;
+}
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Output Story Block */
+#output {
+  margin-top:20px;
+}
+.story-block {
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+.story-block img {
+  max-width:100%;
+  margin-top:15px;
+  border-radius:10px;
+}
+
+/* Recommendations Section */
+.recommendations {
+  margin-top:50px;
+}
+.recommendations h2 {
+  font-size:2em;
+  color:#70c0ff;
+  margin-bottom:15px;
+}
+
+.recommendation-cards {
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card img {
+  width:100%;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+.card h3 {
+  margin:0;
+  font-size:1.1em;
+  color:#ffdf70;
+}
+.card p {
+  font-size:0.9em;
+  color:#c0c0c0;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feel Time - AI Story Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="rainCanvas"></canvas>
+
+<header>
+  <h1>Feel Time</h1>
+  <p>Immerse yourself in AI-generated stories with characters, emotions, and atmosphere</p>
+</header>
+
+<main>
+  <!-- Story Generation Section -->
+  <section class="story-generator">
+    <h2>Generate Your Story</h2>
+    <div class="input-container">
+      <input type="text" id="apiKey" placeholder="Enter your OpenAI API Key">
+      <input type="text" id="bookName" placeholder="Enter book/manga/manhwa name">
+      <button id="generateBtn">Generate Story</button>
+    </div>
+    <div id="output"></div>
+  </section>
+
+  <!-- Recommendations Section -->
+  <section class="recommendations">
+    <h2>Popular & Fan Favorite Books</h2>
+    <div class="recommendation-cards" id="recommendationCards">
+      <!-- Cards will be generated dynamically -->
+    </div>
+  </section>
+</main>
+
+<script src="rain.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
